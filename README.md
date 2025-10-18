@@ -1,0 +1,1 @@
+# EzGuard-certificate
